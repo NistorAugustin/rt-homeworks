@@ -1,0 +1,9 @@
+# secrete: nu ajung pe GitHub
+aplicatie-java/config.properties
+esp32_tracker/secrets.h
+
+# fisiere generate la rulare si la compilare
+aplicatie-java/target/
+target/
+.idea/
+*.iml
